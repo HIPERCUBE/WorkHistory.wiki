@@ -70,9 +70,15 @@ Check List 형태로 만어들이 등록되어있다.
 ### 13 Sat
 * 오후 1~6 C++ Concurrency in Action 스터디 (강남)
 * 루씬 인액션 공부
-* Hackers Vocabulary 1 마무리
+* Hackers Vocabulary 1
 * Compressor README 업데이트
 ```
 OS개발 책 사고나서 보니까 1권이 아니라 2권이다. 내일 교보문고가서 1권도 사야겠다. 이번달 책값 많이깨지네...
 사논 책은 많은데 아직 다 공부 못했다. 당분간 책은 사지말고, 가지고 있는 책부터 다 봐야겠다.
 ```
+
+### 14 Sun
+* Hackers Vocabulary Day 1 57개 전부 등록 완료
+* 강남 교보가서 OS 1권 구입
+* 루씬 인액션 Indexer 개발
+* 루씬 인액션 Searcher 개발
