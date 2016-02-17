@@ -101,3 +101,6 @@ OS개발 책 사고나서 보니까 1권이 아니라 2권이다. 내일 교보�
 * 루씬 인액션 Directory
 * 루씬 인액션 Analyzer
 * 루씬 인액션 Document
+
+### 17 Wed
+* 루씬 인액션 Core Searching Class 완료
